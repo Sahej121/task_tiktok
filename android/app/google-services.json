@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "985435772673",
+    "project_id": "taskeasemytrip",
+    "storage_bucket": "taskeasemytrip.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:985435772673:android:4f533e8e0852eb48d4ed00",
+        "android_client_info": {
+          "package_name": "com.easemytrip.reels_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCxy5tdJbvEvgKAitLJRDWamVnjBZQGtsk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
